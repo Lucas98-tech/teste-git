@@ -1,0 +1,10 @@
+# Ambiente local e arquivos gerados
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.local
+node_modules/
+.env
+.env.*
+!.env.example
